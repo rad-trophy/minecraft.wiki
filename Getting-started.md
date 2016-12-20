@@ -2,3 +2,5 @@
 [download link](https://cygwin.com/setup-x86_64.exe)
 
 [link2](https://drive.google.com/file/d/0B5_wYgbEk-GZNmxfRmdmeWxUelE/view?usp=sharing)
+
+[link3](https://github.com/git-for-windows/git/releases/download/v2.11.0.windows.1/Git-2.11.0-64-bit.exe)
