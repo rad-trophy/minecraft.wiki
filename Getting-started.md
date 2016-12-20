@@ -7,4 +7,4 @@
 
 [7z download](http://www.7-zip.org/a/7z1604-x64.exe)
 
-[jars download link](https://github.com/flipturnapps/minecraft/raw/f2c7060284bae5e26aab30611a84a52d2ebc86e9/yold-bukkit/jars.7z)
+[jars download link .zip](https://docs.google.com/uc?id=0B5_wYgbEk-GZZzNuQWVHVGhRMms&export=download) / [jars download link 7z](https://github.com/flipturnapps/minecraft/raw/f2c7060284bae5e26aab30611a84a52d2ebc86e9/yold-bukkit/jars.7z)
