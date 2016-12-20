@@ -44,5 +44,5 @@ All the results should be versions and not "bash: whatever not found"
 3. Run `git status`
 4. Look for similar output see below
 
-![git output](https://docs.google.com/uc?id=0B5_wYgbEk-GZN2c3ZG8xTDAzZlE&export=download "Logo Title Text 1")
+![git output](https://docs.google.com/uc?id=0B5_wYgbEk-GZN2c3ZG8xTDAzZlE&export=download "git output")
 
