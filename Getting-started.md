@@ -42,7 +42,12 @@ All the results should be versions and not "bash: whatever not found"
 1. Reopen cygwin
 2. Ensure your working directory is */cygdrive/c/path/to/serverfolder*
 3. Run `git status`
-4. Look for similar output see below
+4. Look for similar output (see below)
 
 ![git output](https://docs.google.com/uc?id=0B5_wYgbEk-GZN2c3ZG8xTDAzZlE&export=download "git output")
 
+Run `cd yold-bukkit`
+
+Run `java -jar craftbukkit.jar`
+
+Look familiar?
