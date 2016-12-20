@@ -32,4 +32,5 @@ All the results should be versions and not "bash: whatever not found"
 1. Make an empty folder where the server will live
 2. Open cygwin
 3. Run `cd /cygdrive/c/path/to/the/folder` (use tab to autocomplete)
-4. Run `git pull https://github.com/flipturnapps/minecraft.git` (sorry idk if there is an easy way to copy/paste)
+4. Run `git pull https://github.com/flipturnapps/minecraft.git` (sorry I don't know if there is an easy way to copy/paste)
+5. Run `ls` and look for similar files you see at [this page](https://github.com/flipturnapps/minecraft)
