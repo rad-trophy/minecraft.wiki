@@ -17,3 +17,4 @@ java -version
 git --version
 python --version
 ```
+3. All the results should be versions and not "bash: whatever not found"
