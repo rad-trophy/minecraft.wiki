@@ -16,6 +16,7 @@
 3. Look for cygwin64 on C drive root (and find it otherwise something broke)
 4. Extract cygwin.zip to C root so that the file structure lines up
 5. Ensure you have java (the next step will test that)
+6. Extract jars into a temporary folder
 
 ### 3) Test installations
 1. Open cygwin from start menu
