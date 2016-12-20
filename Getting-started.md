@@ -37,3 +37,12 @@ All the results should be versions and not "bash: whatever not found"
 6. Minimize cygwin
 7. **Cut** craftbukkit.jar from the temporary folder to *yourserverfolder/yold-bukkit*
 8. Copy all the other files from the jars temporary folder to *yold-bukkit/plugins*
+
+### 5) Test everything
+1. Reopen cygwin
+2. Ensure your working directory is */cygdrive/c/path/to/serverfolder*
+3. Run `git status`
+4. Look for similar output see below
+
+![git output](https://docs.google.com/uc?id=0B5_wYgbEk-GZN2c3ZG8xTDAzZlE&export=download "Logo Title Text 1")
+
