@@ -1,1 +1,1 @@
-Welcome to the minecraft wiki!
+Welcome to the wiki!
