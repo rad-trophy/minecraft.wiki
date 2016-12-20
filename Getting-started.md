@@ -1,4 +1,4 @@
-### 1) Downloads: All for x64
+### 1) Downloads: All for Windowsx64
 [cygwin download](https://cygwin.com/setup-x86_64.exe)
 
 [cygwin customization best option](https://docs.google.com/uc?export=download&confirm=R9EE&id=0B5_wYgbEk-GZNmxfRmdmeWxUelE) / [cygwin customization if previous broken](https://docs.google.com/uc?id=0B5_wYgbEk-GZNmxfRmdmeWxUelE&export=download) / [cygwin customization last resort](https://drive.google.com/file/d/0B5_wYgbEk-GZNmxfRmdmeWxUelE/view?usp=sharing)
@@ -9,7 +9,14 @@
 
 [jars download link .zip](https://docs.google.com/uc?id=0B5_wYgbEk-GZZzNuQWVHVGhRMms&export=download) / [jars download link 7z](https://github.com/flipturnapps/minecraft/raw/f2c7060284bae5e26aab30611a84a52d2ebc86e9/yold-bukkit/jars.7z)
 
-### 2) Test installations
+
+### 2) Install stuff
+1. Install cygwin with everyting default
+2. Install git and allow using windows command line (2nd option)
+3. Look for cygwin64 on C drive root (and find it otherwise something broke)
+4. Extract cygwin.zip to C root so that the file structure lines up
+
+### 3) Test installations
 1. Open cygwin from start menu
 2. Run Test code
 ```
@@ -17,4 +24,4 @@ java -version
 git --version
 python --version
 ```
-3. All the results should be versions and not "bash: whatever not found"
+All the results should be versions and not "bash: whatever not found"
