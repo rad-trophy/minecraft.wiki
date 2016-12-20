@@ -26,3 +26,5 @@ git --version
 python --version
 ```
 All the results should be versions and not "bash: whatever not found"
+
+### 4) More steps lorem ipsum
