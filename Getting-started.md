@@ -31,4 +31,4 @@ All the results should be versions and not "bash: whatever not found"
 ### 4) Pull the repo
 1. Make an empty folder where the server will live
 2. Open cygwin
-3. Run >cd /cygdrive/c/path/to/the/folder
+3. Run > cd /cygdrive/c/path/to/the/folder
