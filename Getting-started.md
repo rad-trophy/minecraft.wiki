@@ -33,7 +33,7 @@ All the results should be versions and not "bash: whatever not found"
 2. Open cygwin
 3. Run `cd /cygdrive/c/path/to/the/folder` (use tab to autocomplete)
 4. Run `git pull https://github.com/flipturnapps/minecraft.git` (sorry I don't know if there is an easy way to copy/paste)
-5. Run `ls` and look for similar files you see at [this page](https://github.com/flipturnapps/minecraft)
+5. Run `ls` and look for similar files you see at [this page](https://github.com/rad-trophy/minecraft)
 6. Minimize cygwin
 7. **Cut** craftbukkit.jar from the temporary folder to *yourserverfolder/yold-bukkit*
 8. Copy all the other files from the jars temporary folder to *yold-bukkit/plugins*
