@@ -22,5 +22,7 @@ Making a commit can be done like this (first setup your working directory in cyg
 # Make the time in the format YYYY-MM-DD-24HR
 git commit -a -m "2017-01-09-0917" # This is January 9, 2017 at 9:17am
 ```
+The `-a` flag selects all the changed files.
+The `-m` flag tells git that you have a message to go along with your changes.
 ##Pushing
 ##Branches
