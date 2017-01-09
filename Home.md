@@ -5,4 +5,4 @@ Welcome to the wiki!
 
 [How to Git 101](https://github.com/rad-trophy/minecraft/wiki/How-to-Git-101)
 
-[Link to Skaiacraft](https://docs.google.com/uc?export=download&confirm=R9EE&id=0B5_wYgbEk-GZc1NxTEM2cUFDeU0)
+[Download Skaiacraft](https://docs.google.com/uc?export=download&confirm=R9EE&id=0B5_wYgbEk-GZc1NxTEM2cUFDeU0)
