@@ -33,7 +33,7 @@ All the results should be versions and not "bash: whatever not found"
 4. Run `git clone https://github.com/radtrophy/minecraft.git minecraftserver` (sorry I don't know if there is an easy way to copy/paste)
 6. Minimize cygwin
 7. **Cut** craftbukkit.jar from the temporary folder to *minecraftserver/yold-bukkit*
-8. Copy all the other files from the jars temporary folder to *minecraftserver/yold-bukkit/plugins*
+8. Copy all the other files from the jars temporary folder to *minecraftserver/yold-bukkit/**plugins****
 
 ### 5) Test everything
 1. Reopen cygwin
