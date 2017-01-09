@@ -1,7 +1,13 @@
 First complete the [Getting Started](https://github.com/rad-trophy/minecraft/wiki/Getting-started) page.
 
-#What git is
-#Pulling
-#Commits
-#Pushing
-#Branches
+
+##Working Directory
+##Pulling
+Pulling is easy. If you have already set everything up, it can be done like this (provided you are in the correct working directory)
+```shell
+git pull
+```
+
+##Commits
+##Pushing
+##Branches
