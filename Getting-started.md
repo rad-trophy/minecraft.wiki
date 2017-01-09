@@ -32,11 +32,10 @@ All the results should be versions and not "bash: whatever not found"
 1. ~~Make an empty folder where the server will live~~ Dont actually. Just know where you want the forlder to be.
 2. Open cygwin
 3. Run `cd /cygdrive/c/path/to/the/parent/folder` (use tab to autocomplete if typing is hard)
-4. Run `git clone https://github.com/radtrophy/minecraft.git` (sorry I don't know if there is an easy way to copy/paste)
-5. Run `ls` and look for similar files you see at [this page](https://github.com/rad-trophy/minecraft)
+4. Run `git clone https://github.com/radtrophy/minecraft.git minecraftserver` (sorry I don't know if there is an easy way to copy/paste)
 6. Minimize cygwin
-7. **Cut** craftbukkit.jar from the temporary folder to *yourserverfolder/yold-bukkit*
-8. Copy all the other files from the jars temporary folder to *yold-bukkit/plugins*
+7. **Cut** craftbukkit.jar from the temporary folder to *minecraftserver/yold-bukkit*
+8. Copy all the other files from the jars temporary folder to *minecraftserver/yold-bukkit/plugins*
 
 ### 5) Test everything
 1. Reopen cygwin
