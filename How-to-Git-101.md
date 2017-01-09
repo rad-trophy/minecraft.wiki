@@ -23,6 +23,15 @@ Making a commit can be done like this (first setup your working directory in cyg
 git commit -a -m "2017-01-09-0917" # This is January 9, 2017 at 9:17am
 ```
 The `-a` flag selects all the changed files.
+
 The `-m` flag tells git that you have a message to go along with your changes.
 ##Pushing
+Pushing is overwriting your changes to the "cloud".  You have to have at least one commit finalized on your computer to push. 
+
+Make sure your working directory is correct:
+
+```shell
+git push
+```
+
 ##Branches
