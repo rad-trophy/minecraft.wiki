@@ -11,7 +11,7 @@
 
 
 ### 2) Install stuff
-1. Install cygwin with everyting default
+1. Install cygwin with everyting default, yes it looks scary but just click through
 2. Install git and allow using windows command line (2nd option)
 3. Look for cygwin64 on C drive root (and find it otherwise something broke)
 4. Extract cygwin.zip to C root so that the file structure lines up
@@ -28,11 +28,11 @@ python --version
 ```
 All the results should be versions and not "bash: whatever not found"
 
-### 4) Pull the repo and setup
-1. Make an empty folder where the server will live
+### 4) Clone the repo and setup
+1. ~~Make an empty folder where the server will live~~ Dont actually. Just know where you want the forlder to be.
 2. Open cygwin
-3. Run `cd /cygdrive/c/path/to/the/folder` (use tab to autocomplete)
-4. Run `git pull https://github.com/flipturnapps/minecraft.git` (sorry I don't know if there is an easy way to copy/paste)
+3. Run `cd /cygdrive/c/path/to/the/parent/folder` (use tab to autocomplete if typing is hard)
+4. Run `git clone https://github.com/radtrophy/minecraft.git` (sorry I don't know if there is an easy way to copy/paste)
 5. Run `ls` and look for similar files you see at [this page](https://github.com/rad-trophy/minecraft)
 6. Minimize cygwin
 7. **Cut** craftbukkit.jar from the temporary folder to *yourserverfolder/yold-bukkit*
